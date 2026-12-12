@@ -1,12 +1,10 @@
-name: Payment Ledger CI
-
 on:
   push:
     branches:
-      - main
+      - Protect-Main
   pull_request:
     branches:
-      - main
+      - Protect-Main
 
 jobs:
   ledger-ci-gate:
